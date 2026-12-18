@@ -46,7 +46,7 @@ CurrentMembers:
         website: "https://dianabenjumea.github.io/"
         orcid: "https://orcid.org/0000-0003-1840-7178"
         
-      - firstName: "Simon"
+      - firstName: "Dr Simon"
         secondName: "Kolker"
         website: "https://sameysimon.github.io/"
         orcid: "https://orcid.org/0000-0001-9144-2856"
@@ -58,6 +58,7 @@ CurrentMembers:
 
       - firstName: "Dr Yasmeen"
         secondName: "Rafiq"
+        website: "https://research.manchester.ac.uk/en/persons/yasmeen-rafiq/"
 
       - firstName: "Long"
         secondName: "Le" 
@@ -129,6 +130,9 @@ CurrentMembers:
       - firstName: "Iago de Oliveira"
         secondName: "Silvestre"
         orcid: "https://orcid.org/0009-0008-6604-781X"
+        
+      - firstName: "Daniel"
+        secondName: "Krepsky"        
         
   - Institute: "University of Bergen"
     MembersList:
